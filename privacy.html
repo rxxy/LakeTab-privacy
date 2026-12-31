@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>隐私政策 · 湖畔新标签页</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f8f6;--text:#183940;--accent:#066a6c;--muted:#526b70;--rule:#d6e3df}
+@media(prefers-color-scheme:dark){:root{--paper:#10222a;--text:#e1efed;--accent:#88dcca;--muted:#a5c1c6;--rule:#2d4953}}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.9 system-ui,"Microsoft YaHei",sans-serif}
+main{margin:auto;max-width:44rem;padding:clamp(2rem,7vw,5rem) 6vw}
+header,footer{font-size:.9rem;color:var(--muted)}
+header{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:1rem}
+h1{font-size:2rem;margin:2rem 0 1rem;line-height:1.3}
+h2{font-size:1.18rem;color:var(--accent);margin:1.8rem 0 .35rem}
+p{margin:.4rem 0 .7rem}footer{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<header><strong>湖畔 · 新标签页</strong><time datetime="2026-12-31">更新于 2026 年 12 月 31 日</time></header>
+<h1>隐私政策</h1>
+<p>湖畔在 Chrome 新标签页上显示你的书签和快捷方式。扩展不设开发者服务器，不使用分析、广告或跟踪服务。开发者不会收到你的书签、快捷方式或搜索内容。</p>
+<h2>书签与图标</h2>
+<p>湖畔通过 Chrome 书签接口读取书签树，在当前标签页的内存中按标题、网址和目录进行分类及搜索。关闭页面后，这份索引即被释放。扩展不会修改、移动或删除原书签，不读取浏览历史。网站图标由 Chrome 的网站图标接口提供，加载失败时显示域名首字母。</p>
+<p>“跟随书签栏”每次从当前 Chrome 配置的书签栏中，按顺序展示前七个可见网页或文件夹。自动列表只在内存中生成，湖畔不会把它复制到扩展存储或导出文件。</p>
+<p>工作书签的识别依赖文件夹名称，可能存在遗漏。隐藏功能只影响湖畔的显示，不会加密数据，也不会改变 Chrome 本身的书签同步。</p>
+<h2>搜索与访问网站</h2>
+<p>输入时在本机匹配书签、拼音和快捷方式。通过点击或按回车确认网页搜索时，Chrome 会将查询词交给你的默认搜索服务。当没有本地结果且输入不是可访问的网址时，回车会执行网页搜索。打开链接时，目标网站会收到浏览器发出的访问请求。相关服务会按各自的隐私政策处理这些请求。湖畔不保存搜索记录。</p>
+<h2>本机存储与 Chrome 同步</h2>
+<p>扩展使用 Chrome 本机存储保存配置。默认开启“同步个性化设置”，会将主题、默认系统目录、布局、时钟开关、快捷访问模式和手动固定的快捷方式（含名称、完整网址与排列顺序）写入 Chrome 的扩展同步存储。Chrome 可通过 Google 账号在设备间传输这些配置，实际同步取决于浏览器和账号设置。扩展不将整棵书签树写入该存储。</p>
+<p>是否开启个性化同步、是否隐藏工作书签以及整页隐藏状态只保存在本机。请避免固定含密钥、临时访问令牌或其他敏感参数的网址。</p>
+<h2>你的选择</h2>
+<p>你可以在设置中关闭个性化同步，之后的修改仅保存在本机。关闭不会删除已同步的内容。重新开启时会先提示是否以本机配置替换同步区对应的设置。需要同步移除某条快捷方式时，请在开启同步时取消固定，并在其他设备核对结果。</p>
+<p>可在设置中手动导出或导入配置。导出文件为明文 JSON，包含手动固定的名称及网址，包括切换回自动模式前手动固定的项目，请妥善保管，用完后可自行删除。卸载扩展会移除其本机数据。Google 账号内保留的同步数据由 Chrome 管理。</p>
+<h2>用途与联系</h2>
+<p>上述数据仅用于提供新标签页功能。开发者不出售或出租这些数据，不用于广告、信用评估或与本功能无关的用途。有关数据处理、删除或本政策的问题，请通过 Chrome 应用商店中“湖畔 · 新标签页”产品详情列出的开发者联系邮箱提出。</p>
+<footer>如处理方式发生变化，我们会更新本页及更新日期。</footer>
+</main>
+</body>
+</html>
